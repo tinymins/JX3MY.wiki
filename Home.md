@@ -1,1 +1,1 @@
-Welcome to the JX3MY wiki!
+<!--Welcome to the JX3MY wiki!-->
