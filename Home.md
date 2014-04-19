@@ -1,0 +1,1 @@
+Welcome to the JX3MY wiki!
