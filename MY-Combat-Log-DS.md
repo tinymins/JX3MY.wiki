@@ -123,65 +123,123 @@ LOG_TYPE = {
 ### 技能施放日志 (SYS_MSG_UI_OME_SKILL_CAST_LOG)
 
 { arg1, arg2, arg3 }
+
+```
 -- (arg1)dwCaster：技能施放者 (arg2)dwSkillID：技能ID (arg3)dwLevel：技能等级
+```
 
 ### 技能施放结果日志 (SYS_MSG_UI_OME_SKILL_CAST_RESPOND_LOG)
 
 { arg1, arg2, arg3, arg4 }
+
+```
 -- (arg1)dwCaster：技能施放者 (arg2)dwSkillID：技能ID
 -- (arg3)dwLevel：技能等级 (arg4)nRespond：见枚举型[[SKILL_RESULT_CODE]]
+```
 
 ### 技能最终产生的效果（生命值的变化） (SYS_MSG_UI_OME_SKILL_EFFECT_LOG)
 
 { arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标 (arg3)bReact：是否为反击 (arg4)nType：Effect类型 (arg5)dwID:Effect的ID
--- (arg6)dwLevel：Effect的等级 (arg7)bCriticalStrike：是否会心 (arg8)nCount：tResultCount数据表中元素个数 (arg9)tResultCount：数值集合
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)bReact：是否为反击
+-- (arg4)nType：Effect类型
+-- (arg5)dwID:Effect的ID
+-- (arg6)dwLevel：Effect的等级
+-- (arg7)bCriticalStrike：是否会心
+-- (arg8)nCount：tResultCount数据表中元素个数
+-- (arg9)tResultCount：数值集合
+```
 
 ### 格挡日志 (SYS_MSG_UI_OME_SKILL_BLOCK_LOG)
 
 { arg1, arg2, arg3, arg4, arg5, arg6 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标 (arg3)nType：Effect的类型
--- (arg4)dwID：Effect的ID (arg5)dwLevel：Effect的等级 (arg6)nDamageType：伤害类型，见枚举型[[SKILL_RESULT_TYPE]]
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)nType：Effect的类型
+-- (arg4)dwID：Effect的ID
+-- (arg5)dwLevel：Effect的等级
+-- (arg6)nDamageType：伤害类型，见枚举型[[SKILL_RESULT_TYPE]]
+```
 
 ### 技能被屏蔽日志 (SYS_MSG_UI_OME_SKILL_SHIELD_LOG)
 
 { arg1, arg2, arg3, arg4, arg5 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标
--- (arg3)nType：Effect的类型 (arg4)dwID：Effect的ID (arg5)dwLevel：Effect的等级
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)nType：Effect的类型
+-- (arg4)dwID：Effect的ID
+-- (arg5)dwLevel：Effect的等级
+```
 
 ### 技能未命中目标日志 (SYS_MSG_UI_OME_SKILL_MISS_LOG)
 
 { arg1, arg2, arg3, arg4, arg5 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标
--- (arg3)nType：Effect的类型 (arg4)dwID：Effect的ID (arg5)dwLevel：Effect的等级
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)nType：Effect的类型
+-- (arg4)dwID：Effect的ID
+-- (arg5)dwLevel：Effect的等级
+```
 
 ### 技能命中目标日志 (SYS_MSG_UI_OME_SKILL_HIT_LOG)
 
 { arg1, arg2, arg3, arg4, arg5 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标
--- (arg3)nType：Effect的类型 (arg4)dwID：Effect的ID (arg5)dwLevel：Effect的等级
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)nType：Effect的类型
+-- (arg4)dwID：Effect的ID
+-- (arg5)dwLevel：Effect的等级
+```
 
 ### 技能被闪避日志 (SYS_MSG_UI_OME_SKILL_DODGE_LOG)
 
 { arg1, arg2, arg3, arg4, arg5 }
--- (arg1)dwCaster：施放者 (arg2)dwTarget：目标
--- (arg3)nType：Effect的类型 (arg4)dwID：Effect的ID (arg5)dwLevel：Effect的等级
+
+```
+-- (arg1)dwCaster：施放者
+-- (arg2)dwTarget：目标
+-- (arg3)nType：Effect的类型
+-- (arg4)dwID：Effect的ID
+-- (arg5)dwLevel：Effect的等级
+```
 
 ### 普通治疗日志 (SYS_MSG_UI_OME_COMMON_HEALTH_LOG)
 
 { arg1, arg2 }
--- (arg1)dwCharacterID：承疗玩家ID (arg2)nDeltaLife：增加血量值
+
+```
+-- (arg1)dwCharacterID：承疗玩家ID 
+--(arg2)nDeltaLife：增加血量值
+```
 
 ### 死亡日志 (SYS_MSG_UI_OME_DEATH_NOTIFY)
 
 { arg1, arg2 }
--- (arg1)dwCharacterID：死亡目标ID (arg2)dwKiller：击杀者ID
+
+```
+-- (arg1)dwCharacterID：死亡目标ID 
+-- (arg2)dwKiller：击杀者ID
+```
 
 ### 目标坐标信息 (TARGET_LOCATION)
 
 { arg1, arg2, arg3, arg4, arg5 }
+
+```
 -- (arg1)dwType： 目标类型
 -- (arg2)dwID： 目标ID
 -- (arg3)nX： 目标 X 坐标
 -- (arg4)nY： 目标 Y 坐标
 -- (arg5)nZ： 目标 Z 坐标
+```
