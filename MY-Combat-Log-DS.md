@@ -44,6 +44,7 @@ LOG_TYPE = {
 	SYS_MSG_UI_OME_SKILL_DODGE_LOG        = 26, -- 技能被闪避日志
 	SYS_MSG_UI_OME_COMMON_HEALTH_LOG      = 27, -- 普通治疗日志
 	SYS_MSG_UI_OME_DEATH_NOTIFY           = 28, -- 死亡日志
+	TARGET_LOCATION                       = 29, -- 目标坐标信息
 }
 ```
 
@@ -175,3 +176,12 @@ LOG_TYPE = {
 
 { arg1, arg2 }
 -- (arg1)dwCharacterID：死亡目标ID (arg2)dwKiller：击杀者ID
+
+### 目标坐标信息 (TARGET_LOCATION)
+
+{ arg1, arg2, arg3, arg4, arg5 }
+-- (arg1)dwType： 目标类型
+-- (arg2)dwID： 目标ID
+-- (arg3)nX： 目标 X 坐标
+-- (arg4)nY： 目标 Y 坐标
+-- (arg5)nZ： 目标 Z 坐标
